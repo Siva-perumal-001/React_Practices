@@ -1,6 +1,7 @@
 import '../styles/style.css'
 
 function Card(props) {
+
     return (
         <>
             <div className='card'>
@@ -12,7 +13,7 @@ function Card(props) {
                     <div className='card-loc'>
                         <img src="./map.png" alt="location-logo" />
                         <p>{props.country}</p>
-                        <a href={props.map} target='blank'>View on Google Maps</a>
+                        <a href={props.loc} target='blank'>View on Google Maps</a>
                     </div>
                     <div className='card-data'>
                         <h1>{props.title}</h1>
